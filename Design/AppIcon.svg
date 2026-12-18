@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse"
+                    x1="260" y1="100" x2="720" y2="924">
+      <stop offset="0" stop-color="#2459DB"/>
+      <stop offset="0.48" stop-color="#1539A6"/>
+      <stop offset="1" stop-color="#091945"/>
+    </linearGradient>
+
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000729" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <linearGradient id="download" gradientUnits="userSpaceOnUse"
+                    x1="358" y1="248" x2="358" y2="776">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#F7FBFF"/>
+      <stop offset="1" stop-color="#D3ECFF"/>
+    </linearGradient>
+
+    <linearGradient id="upload" gradientUnits="userSpaceOnUse"
+                    x1="358" y1="248" x2="358" y2="776">
+      <stop offset="0" stop-color="#13DCC8"/>
+      <stop offset="0.55" stop-color="#38F2C4"/>
+      <stop offset="1" stop-color="#85FFCF"/>
+    </linearGradient>
+
+    <filter id="shadow" filterUnits="userSpaceOnUse"
+            x="0" y="0" width="1024" height="1024">
+      <feGaussianBlur stdDeviation="18"/>
+      <feOffset dy="19"/>
+    </filter>
+  </defs>
+
+  <rect x="104" y="104" width="816" height="816" rx="181"
+        fill="#020B29" fill-opacity="0.32" filter="url(#shadow)"/>
+
+  <rect x="100" y="100" width="824" height="824" rx="185"
+        fill="url(#body)"/>
+
+  <rect x="103" y="103" width="818" height="818" rx="182"
+        fill="none" stroke="url(#rim)" stroke-width="6"/>
+
+  <path fill="url(#download)" d="
+    M328 248
+    H388
+    Q430 248 430 290
+    V309
+    Q430 320 420 325
+    L304 376
+    Q286 384 286 364
+    V290
+    Q286 248 328 248
+    Z
+
+    M286 441
+    Q286 430 296 425
+    L412 374
+    Q430 366 430 386
+    V532
+    Q430 544 442 544
+    H498
+    C519 544 530 568 516 586
+    L380 764
+    C369 780 347 780 336 764
+    L200 586
+    C186 568 197 544 218 544
+    H274
+    Q286 544 286 532
+    Z"/>
+
+  <path transform="rotate(180 512 512)" fill="url(#upload)" d="
+    M328 248
+    H388
+    Q430 248 430 290
+    V309
+    Q430 320 420 325
+    L304 376
+    Q286 384 286 364
+    V290
+    Q286 248 328 248
+    Z
+
+    M286 441
+    Q286 430 296 425
+    L412 374
+    Q430 366 430 386
+    V532
+    Q430 544 442 544
+    H498
+    C519 544 530 568 516 586
+    L380 764
+    C369 780 347 780 336 764
+    L200 586
+    C186 568 197 544 218 544
+    H274
+    Q286 544 286 532
+    Z"/>
+</svg>

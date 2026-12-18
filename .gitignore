@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Local Xcode settings and window state
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Build products and test results
+/build/
+DerivedData/
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+*.xcresult
