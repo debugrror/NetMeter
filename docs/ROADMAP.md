@@ -28,6 +28,6 @@ SNMPv2c monitoring is experimental. Codec and counter tests exist. **No real rou
 
 ## Before distributing binaries
 
-Replace the placeholder `com.example.NetMeter` with a stable bundle identifier. Check how that change affects existing sandbox data, preferences, Keychain access, permissions and login registration. Plan a migration before asking users to switch builds.
+Keep the bundle identifier `com.debugrror.NetMeter` stable. Changing it gives the app a new sandbox container, so saved history, preferences, Keychain access, permissions and login registration do not carry over. Forks that distribute builds should use their own identifier.
 
 If downloadable builds are offered, sign and notarise them, then verify a fresh installation and an upgrade on the macOS versions claimed for that release.

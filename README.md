@@ -99,7 +99,7 @@ The router's counters cover traffic across that interface for the household. Net
 
 ## Status
 
-Initial source release. The interface is English only. The bundle identifier is still the placeholder `com.example.NetMeter`.
+Initial source release. The interface is English only.
 
 On one Mac, memory use was about 14 MB with no window open and CPU use was about 2% while showing live speed. Results may vary.
 
